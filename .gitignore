@@ -1,0 +1,9 @@
+data/
+cache/
+*.pt
+*.h5
+*.pkl
+*.npz
+*.csv
+*.xls
+venv/
